@@ -1,0 +1,25 @@
+div{
+    background-color: grey;
+    padding: 10px;
+    margin: 10px;
+    color: white;
+    text-align: center;
+}
+#box1{
+  background-color: #f493cf;
+    padding: 5px;
+    margin: 5px;
+    
+}
+#box{
+     color: rgb(248, 4, 4);
+    font-style: italic;
+}
+#box2{
+
+    margin-top: 10px;
+     background-color:#ffa8ce;
+    padding: 5px;
+    margin: 5px;
+    
+}
